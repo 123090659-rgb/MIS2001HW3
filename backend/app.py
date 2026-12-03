@@ -26,7 +26,7 @@ DATABASE_URL = os.environ.get("DATABASE_URL")
 if not DATABASE_URL and os.environ.get("POSTGRES_HOST"):
     # Containerized / explicit PostgreSQL setup
     DATABASE_URL = (
-        f"postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        f"postgresql+psycopg2://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
     )
 if not DATABASE_URL:
     # Plain local run: fall back to a file-based SQLite database

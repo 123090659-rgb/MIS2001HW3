@@ -1,0 +1,5 @@
+protocol=https
+host=github.com
+username=123090659-rgb
+path=
+

@@ -5,3 +5,5 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+_cred.txt
+_log*.txt

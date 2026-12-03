@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIS2001 Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>MIS2001 Task Tracker</h1>
+      <p class="subtitle">Frontend · Backend · Database — Individual Assignment 3</p>
+    </header>
+
+    <section class="api-status">
+      <span id="db-status" class="dot"></span>
+      <span id="db-status-text">Checking backend &amp; database…</span>
+    </section>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Add a new task…" autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+    <p id="empty-msg" class="empty hidden">No tasks yet — add one above.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
